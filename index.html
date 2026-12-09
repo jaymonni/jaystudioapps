@@ -1,273 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<title>Mansoa - Créateur d'applications mobiles</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f3f4f8;
-  color: #111827;
-}
-
-/* BANNIERE */
-.banner-container {
-  position: relative;
-}
-
-.banner {
-  width: 100%;
-  max-height: 370px;
-  object-fit: cover;
-  display: block;
-}
-
-/* BOUTON FLOTTANT */
-.banner-content {
-  position: absolute;
-  bottom: -80px;
-  width: 100%;
-  text-align: center;
-}
-
-.cta-button {
-  display: inline-block;
-  padding: 14px 28px;
-  background: linear-gradient(135deg, #2563eb, #6366f1);
-  color: white;
-  font-weight: bold;
-  border-radius: 999px;
-  text-decoration: none;
-  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
-  border: 2px solid rgba(255,255,255,0.2);
-  transition: all 0.2s ease;
-}
-
-.cta-button:hover {
-  transform: translateY(-2px) scale(1.05);
-}
-
-/* HERO */
-.hero {
-  text-align: center;
-  padding: 70px 20px 20px;
-}
-
-.hero h1 {
-  margin: 0;
-  font-size: 36px;
-  color: #172554;
-}
-
-.hero p {
-  margin-top: 15px;
-  font-size: 18px;
-  color: #374151;
-  max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-/* CONTENU */
-.container {
-  max-width: 1000px;
-  margin: 60px auto 0;
-  padding: 50px 20px 20px;
-}
-
-.section {
-  background: white;
-  border-radius: 16px;
-  padding: 25px;
-  margin-bottom: 40px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-.section h2 {
-  margin-top: 0;
-  color: #172554;
-}
-
-.section p {
-  color: #374151;
-}
-
-/* LISTE */
-.values-list {
-  list-style: none;
-  padding-left: 0;
-}
-
-.values-list li {
-  margin-bottom: 10px;
-}
-
-/* APPS */
-.apps-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.app-card {
-  background: #fff;
-  border: 1px solid #e5e7eb;
-  border-radius: 16px;
-  padding: 20px;
-  text-align: center;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-}
-.app-card h3 {
-  margin-bottom: 10px;
-}
-.app-card p {
-  margin-bottom: 15px;
-}
-}
-
-.app-link {
-  display: inline-block;
-  padding: 10px 16px;
-  background: #2563eb;
-  color: white;
-  border-radius: 8px;
-  text-decoration: none;
-}
-
-.app-link:hover {
-  background: #1d4ed8;
-}
-
-  .app-icon {
-  width: 80px;
-  height: 80px;
-  border-radius: 20px;
-  margin-bottom: 15px;
-  object-fit: cover;
-}
-
-/* FOOTER */
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #4b5563;
-  font-size: 14px;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez les applications mobiles de Jay Studio Apps.">
+  <title>Jay Studio Apps</title>
+  <link rel="stylesheet" href="studio.css">
 </head>
-
 <body>
-
-<header>
-  <div class="banner-container">
-    <img src="banniere.jpg" class="banner">
-
-    <div class="banner-content">
-      <a class="cta-button" href="applications.html">
-        🚀 Découvrir mes applications
-      </a>
-    </div>
-  </div>
-</header>
-
-<div class="container">
-
-  <div class="section">
-    <h2>Bienvenue 👋</h2>
-
-<p>Mansoa est mon espace personnel dédié à la création d’applications mobiles.</p>
-<p>Je développe des applis simples, pratiques et accessibles, pensées pour être utiles au quotidien.</p>
-<p>Pas de complexité inutile : l’objectif est d’aller à l’essentiel avec une expérience claire et agréable.</p>
-  </div>
-
-  <div class="section">
-    <h2>Ma façon de créer</h2>
-<ul class="values-list">
-  <li>✔ Simplicité : des applications faciles à prendre en main</li>
-  <li>✔ Clarté : une interface intuitive et lisible</li>
-  <li>✔ Utilité : répondre à un besoin concret</li>
-</ul>
-
-<p>Chaque projet est conçu pour être efficace, rapide à comprendre et agréable à utiliser.</p>
-    </ul>
-  </div>
-
-  <div class="section">
-    <h2>Mes applications 📱</h2>
-
-<p>Découvrez les applications que je développe et accédez à leur présentation complète.</p>
-
-    <div class="apps-grid">
-   <div class="app-card">
-
-  <img src="dealio.png" class="app-icon">
- <h3>Dealio</h3>
-  <p>Recherchez rapidement sur plusieurs sites.</p>
-
-  <a class="app-link" href="dealio.html">Découvrir</a>
-</div>
-
-      <div class="app-card">
-        
-        <img src="AvantApres.png" class="app-icon">
-         <h3>Avant Après</h3>
-        <p>Comparez vos transformations en photos.</p>
-        
-        <a class="app-link" href="avant-apres.html">Découvrir</a>
+  <header class="site-header">
+    <nav class="shell" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-current="page">Jay Studio <span>Apps</span></a>
+      <a href="applications.html">Applications</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <h1>Des applis pour le quotidien et le plein air</h1>
+      <p>Choisir ta prochaine action, suivre un projet en photos ou préparer ta prochaine course.</p>
+      <a class="button" href="applications.html">Découvrir les applications</a>
+    </section>
+    <section aria-labelledby="selection">
+      <h2 id="selection">À découvrir</h2>
+      <div class="grid">
+      <article class="card">
+        <img src="AvantApres.png" width="64" height="64" alt="">
+        <h3>Avant / Après</h3>
+        <p>Comparez vos photos et retrouvez l’évolution de vos projets au fil du temps.</p>
+        <a href="avant-apres.html">Découvrir<span class="sr-only"> Avant / Après</span></a>
+      </article>
+      <article class="card">
+        <img src="nowy.png" width="64" height="64" alt="">
+        <h3>Nowy</h3>
+        <p>Choisis quoi faire selon le temps dont tu disposes et ton niveau d’énergie.</p>
+        <a href="nowy.html">Découvrir<span class="sr-only"> Nowy</span></a>
+      </article>
+      <article class="card">
+        <h3>RaceHub</h3>
+        <p>Trouve des courses sur route et en trail, organise ton calendrier et conserve tes résultats.</p>
+        <a href="racehub.html">Voir le projet<span class="sr-only"> RaceHub</span></a>
+      </article>
       </div>
-
-     <div class="app-card">
-
-  <div class="app-header">
-    <img src="nowy.png" class="app-icon">
-    <h3>Nowy</h3>
-  </div>
-
-  <p>
-    Trouve quoi faire selon ton temps et ton énergie.
-  </p>
-
-  <a class="app-link" href="nowy.html">Découvrir</a>
-</div>
-
-     <div class="app-card">
-  </a>
-
-</div>
-    </div>
-
-  </div>
-
-</div>
-
-<footer>
-  <p>© 2026 Mansoa - Créateur d'applications mobiles</p>
-
-  <p>
-    Contact : 
-    <a href="mailto:mansoa.app@gmail.com?subject=Contact Mansoa">
-  mansoa.app@gmail.com
-</a>
-  </p>
-
-  <p>
-    <p>
-  <a href="mentions-legales.html">Mentions légales</a> |
-  <a href="confidentialite.html">Confidentialité</a>
-</p>
-  </p>
-</footer>
-
+    </section>
+  </main>
+  <footer class="shell">
+    <a href="mailto:mansoa.app@gmail.com">Contact</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="confidentialite.html">Confidentialité</a>
+  </footer>
 </body>
 </html>
